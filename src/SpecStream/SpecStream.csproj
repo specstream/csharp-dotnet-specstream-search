@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageId>SpecStream</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>SpecStream SAS</Authors>
+    <Description>Live web search, page extraction and Google CSE, Bing v7, Tavily and Exa drop-in routes on HttpClient.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://specstream.ai/search-api</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/specstream/csharp-dotnet-specstream-search</RepositoryUrl>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+</Project>
